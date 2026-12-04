@@ -55,7 +55,6 @@
 		<javacpp.version>1.5.14</javacpp.version>
 		<jsoup.version>1.24.1</jsoup.version>
 		<jts.version>1.20.0</jts.version>
-		<jts-io.version>1.20.0</jts-io.version>
 		<leptonica.version>1.87.0</leptonica.version>
 		<mapstruct.version>1.6.3</mapstruct.version>
 		<metadata-extractor.version>2.22.0</metadata-extractor.version>
@@ -639,7 +638,7 @@
 			<dependency>
 				<groupId>org.locationtech.jts.io</groupId>
 				<artifactId>jts-io-common</artifactId>
-				<version>${jts-io.version}</version>
+				<version>${jts.version}</version>
 			</dependency>
 			<!-- https://mvnrepository.com/artifact/org.mapstruct/mapstruct -->
 			<dependency>
