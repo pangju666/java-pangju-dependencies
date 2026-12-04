@@ -52,6 +52,9 @@
 - chore: 去除spring-vault-core
 - chore: 升级poi至 6.0.0
 - chore: 新增flowable 8.0.0
+- chore: 新增sis-referencing 1.7
+- chore: 新增jts-core 1.20.0
+- chore: 新增jts-io-common 1.20.0
 
 ## [2.0.0] 2026.3.24
 
